@@ -2,12 +2,6 @@ pipeline {
     agent any
 
     stages {
-        stage('Checkout Code') {
-            steps {
-                git branch: 'main',
-                url: 'https://github.com/<YOUR-USERNAME>/flask-login-pipeline.git'
-            }
-        }
 
         stage('Build Docker Image') {
             steps {
@@ -24,7 +18,7 @@ pipeline {
 
         stage('Success') {
             steps {
-                echo 'Login Page Deployed Successfully'
+                echo 'Flask Login Page Deployed Successfully'
             }
         }
     }
